@@ -1,0 +1,189 @@
+pets:
+  duck:
+    tier: 1
+    base_attack: 2
+    base_health: 2
+    ability:
+      trigger: ON_SELL
+      target: SHOP_PETS
+      effect:
+        type: BUFF_STATS
+      level_1:
+        health: 1
+      level_2:
+        health: 2
+      level_3:
+        health: 3
+
+  beaver:
+    tier: 1
+    base_attack: 3
+    base_health: 2
+    ability:
+      trigger: ON_SELL
+      target: RANDOM_FRIENDS
+      targets: 2
+      effect:
+        type: BUFF_STATS
+      level_1:
+        attack: 1
+      level_2:
+        attack: 2
+      level_3:
+        attack: 3
+
+  pigeon:
+    tier: 1
+    base_attack: 3
+    base_health: 1
+    ability:
+      trigger: ON_SELL
+      effect:
+        type: STOCK_SHOP
+        item: breadcrumb
+        item_type: FOOD
+        cost: 0
+      level_1:
+        quantity: 1
+      level_2:
+        quantity: 2
+      level_3:
+        quantity: 3
+
+  otter:
+    tier: 1
+    base_attack: 1
+    base_health: 4
+    ability:
+      trigger: ON_BUY
+      target: RANDOM_FRIENDS
+      effect:
+        type: BUFF_STATS
+      level_1:
+        targets: 1
+        health: 1
+      level_2:
+        targets: 2
+        health: 1
+      level_3:
+        targets: 3
+        health: 1
+
+  pig:
+    tier: 1
+    base_attack: 1
+    base_health: 4
+    ability:
+      trigger: ON_SELL
+      target: SELF
+      effect:
+        type: GIVE_GOLD
+      level_1:
+        gold: 1
+      level_2:
+        gold: 2
+      level_3:
+        gold: 3
+
+  ant:
+    tier: 1
+    base_attack: 2
+    base_health: 2
+    ability:
+      trigger: ON_FAINT
+      target: RANDOM_FRIEND
+      effect:
+        type: BUFF_STATS
+      level_1:
+        attack: 1
+        health: 1
+      level_2:
+        attack: 2
+        health: 2
+      level_3:
+        attack: 3
+        health: 3
+
+  mosquito:
+    tier: 1
+    base_attack: 2
+    base_health: 2
+    ability:
+      trigger: START_OF_BATTLE
+      target: RANDOM_ENEMY
+      effect:
+        type: DEAL_DAMAGE
+      level_1:
+        damage: 1
+      level_2:
+        damage: 2
+      level_3:
+        damage: 3
+
+  fish:
+    tier: 1
+    base_attack: 2
+    base_health: 3
+    ability:
+      trigger: ON_LEVEL
+      target: RANDOM_FRIENDS
+      targets: 2
+      effect:
+        type: BUFF_STATS
+      level_2:
+        attack: 1
+        health: 1
+      level_3:
+        attack: 2
+        health: 2
+
+  cricket:
+    tier: 1
+    base_attack: 1
+    base_health: 3
+    ability:
+      trigger: ON_FAINT
+      effect:
+        type: SUMMON_PET
+        pet: zombie_cricket
+      level_1:
+        summon_attack: 1
+        summon_health: 1
+      level_2:
+        summon_attack: 2
+        summon_health: 2
+      level_3:
+        summon_attack: 3
+        summon_health: 3
+
+  horse:
+    tier: 1
+    base_attack: 2
+    base_health: 1
+    ability:
+      trigger: FRIEND_SUMMONED
+      target: SUMMONED_FRIEND
+      effect:
+        type: BUFF_STATS
+        temporary: true
+      level_1:
+        attack: 1
+      level_2:
+        attack: 2
+      level_3:
+        attack: 3
+
+tokens:
+  zombie_cricket:
+    is_token: true
+    base_attack: 1
+    base_health: 1
+
+# Additional data needed
+food:
+  breadcrumb:
+    tier: 1
+    effect:
+      type: BUFF_STATS
+      attack: 1
+      health: 0
